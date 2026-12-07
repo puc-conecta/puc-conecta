@@ -1,1 +1,1 @@
-# puc-conecta
+# Bernardo Coelho Hercules
