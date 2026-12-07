@@ -18,6 +18,6 @@ Site em HTML, com várias páginas, hospedado no GitHub Pages.
 
 ## Sobre o projeto
 
-Criado por estudantes da NEMO, liga estudantil da PUC-Rio, a partir da sua atuação no ECOA.
+Criado por membros da NEMO, núcleo de empreendedorismo, junto do grupo de trabalho da disciplina Atitude e Comportamento Empreendedor.
 
 > Projeto estudantil. Para informações oficiais, consulte os canais da PUC-Rio.
